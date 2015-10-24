@@ -13,3 +13,7 @@ Trying to figure out which classes are responsible for which parts of this logic
 * After all fleets are moved, player merges fleets and updates fleet collection. Approaching fleets will merge into orbiting fleets, if possible.
 * After all players have moved, game scans systems for conflict situations and resolves conflicts. Surviving fleets transition from "Approaching" to either "Retreating" or "Arriving" as a result of combat (or the lack thereof). Orbiting fleets may transition to "Retreating".
 * Player scans fleets for "Arriving" status. Arriving fleets transition to orbiting and call owner.Explore(system).
+
+Partial implementation as of 10-23-2015
+* Game calls MoveFleets for each player, which calls Move for each owned fleet.  Fleets that reach their destination are put into the "Arriving" state.
+* Game calls HandleFleetArrival for each player, which calls Arrive for each owned fleet.  Fleets in the "Arriving" state transition to orbiting and call Player::Explore.

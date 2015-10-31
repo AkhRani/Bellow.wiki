@@ -12,7 +12,6 @@ Currently exploration is working.  The most direct path to something that is pla
 This would at least let the player explore and colonize a galaxy.
 
 Near-term tasks:
-* Add player event queue and corresponding Lua APIs.
 * Add colonization command to player and Lua API.
 * Add "Transport" fleet type.
 * Add "Send Colonists" command to player and Lua API.

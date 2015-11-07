@@ -14,7 +14,7 @@ Currently exploration is working.  The most direct path to something that is pla
 This would at least let the player explore and colonize a galaxy.
 
 Near-term tasks:
-* Clean up exploration / per-player system view.  (See [[Exploration]])
+* Add fleet construction hooks (to test colonization)
 * Add colonization command to player and Lua API.
 * Add "Transport" fleet type.
 * Add "Send Colonists" command to player and Lua API.
@@ -26,5 +26,6 @@ Medium-term tasks (Improved Galaxy Exploration):
 * Add GUI
 
 Longer-term tasks (Enemy Galaxy Exploration):
+* Scan [enemy] systems orbited by fleets, add "Last Scanned" turn number.
 * Add explore / expand AI
 * Add ground combat

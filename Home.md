@@ -1,8 +1,8 @@
 Welcome to the Bellow wiki!
 
-Some notes on [[Fleet Movement]]
-
-Some notes on [[Exploration]]
+* Some notes on [[Fleet Movement]]
+* Some notes on [[Exploration]]
+* Some notes on [[Lua]]
 
 Current development direction:
 Currently exploration is working.  The most direct path to something that is playable in the broadest sense is:

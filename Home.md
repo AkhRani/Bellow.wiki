@@ -12,7 +12,8 @@ Currently exploration is working.  The most direct path to something that is pla
 This would at least let the player explore and colonize a galaxy.
 
 Near-term tasks:
-* Add "Transport" fleet type.
+* Move movement logic into Galaxy
+* Add "Transport" class
 * Add "Send Colonists" command to player and Lua API.
 * Add "Last Scanned" and game-wide turn number.
 
